@@ -1,15 +1,17 @@
 import 'package:flutter/material.dart';
 
-/// Peu de couleurs, chacune avec un rôle : le vert sombre guide, le vert et le rouge
+/// Peu de couleurs, chacune avec un rôle : le bleu nuit du logo guide, le vert et le rouge
 /// ne servent qu'à dire juste ou faux, toujours accompagnés d'une icône.
 class Couleurs {
-  static const primaire = Color(0xFF0B5F5C);
-  static const primaireClair = Color(0xFFE5F0EF);
-  static const fond = Color(0xFFF5F7F7);
+  static const primaire = Color(0xFF0B2A5E);
+  static const primaireClair = Color(0xFFE6EEF9);
+  static const fond = Color(0xFFF5F7FA);
   static const carte = Colors.white;
-  static const bord = Color(0xFFDFE6E5);
-  static const texte = Color(0xFF1A2525);
-  static const texte2 = Color(0xFF586968);
+  static const bord = Color(0xFFDDE4EE);
+  static const texte = Color(0xFF13203A);
+  static const texte2 = Color(0xFF56627A);
+  /// Le bleu vif du logo, pour la progression.
+  static const accent = Color(0xFF1A73E8);
   static const juste = Color(0xFF1D7A4D);
   static const justeFond = Color(0xFFE7F3EC);
   static const faux = Color(0xFFB3261E);

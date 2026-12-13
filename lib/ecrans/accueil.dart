@@ -157,7 +157,7 @@ class _CompteARebours extends StatelessWidget {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text('${etat.libelleEpreuve} $texte', style: t.headlineSmall?.copyWith(color: Colors.white)),
-                  Text(MaterialLocalizations.of(context).formatFullDate(d), style: t.bodyMedium?.copyWith(color: const Color(0xFFCFE3E1))),
+                  Text(MaterialLocalizations.of(context).formatFullDate(d), style: t.bodyMedium?.copyWith(color: const Color(0xFFC6D5EE))),
                 ]),
               ),
             ]),

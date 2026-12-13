@@ -67,7 +67,7 @@ class BarreProgres extends StatelessWidget {
           value: valeur.clamp(0, 1),
           minHeight: 7,
           backgroundColor: Couleurs.primaireClair,
-          color: Couleurs.primaire,
+          color: Couleurs.accent,
         ),
       );
 }

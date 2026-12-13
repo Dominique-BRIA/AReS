@@ -1,6 +1,8 @@
 # AReS
 
-**AReS** (Administration des Réseaux, révision) est une application Android pour préparer le CC et le SN du cours d'administration des réseaux (4e année de Génie Informatique, ENSPY).
+![Logo AReS](assets/images/logo.jpg)
+
+**AReS** (Application de Révision de ReSeau), développée par Dominique BRIA, est une application Android pour préparer le CC et le SN du cours d'administration des réseaux (4e année de Génie Informatique, ENSPY).
 
 Elle fonctionne sans Internet et sans compte. Ta progression reste sur ton téléphone.
 
@@ -131,6 +133,6 @@ flutter run
 | `lib/etat.dart` | Progression et réglages enregistrés sur le téléphone |
 | `lib/apparence.dart` | Couleurs, typographie, icônes |
 | `lib/ecrans/` | Accueil, entraînement, examen blanc, réglages |
-| `outils/icone.py` | Redessine l'icône de l'application |
+| `outils/icone.py` | Construit l'icône de l'application à partir de l'emblème du logo (`outils/embleme.png`) |
 
-L'interface reste sobre : de vraies icônes, aucun émoji ni autocollant, et des couleurs qui ont chacune un rôle. Le vert et le rouge ne servent qu'à dire juste ou faux, toujours accompagnés d'une icône et d'un mot.
+L'interface reste sobre : de vraies icônes, aucun émoji ni autocollant, et des couleurs qui ont chacune un rôle : le bleu nuit du logo guide, le bleu vif montre la progression. Le vert et le rouge ne servent qu'à dire juste ou faux, toujours accompagnés d'une icône et d'un mot.

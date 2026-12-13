@@ -106,7 +106,10 @@ class ReglagesPage extends StatelessWidget {
           const TitreSection('À propos'),
           Carte(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('AReS : Administration des Réseaux, révision', style: t.titleMedium),
+              ClipRRect(borderRadius: BorderRadius.circular(10), child: Image.asset('assets/images/logo.jpg', semanticLabel: 'Logo AReS, application de révision de réseau, développée par Dominique BRIA')),
+              const SizedBox(height: 14),
+              Text('AReS : Application de Révision de ReSeau', style: t.titleMedium),
+              Text('Développée par Dominique BRIA', style: t.bodySmall),
               const SizedBox(height: 6),
               Text(
                 '${c.questions.length} questions issues de ${c.sources.length} sources : épreuves passées, cours et exposés '

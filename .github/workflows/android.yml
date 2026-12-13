@@ -61,7 +61,7 @@ jobs:
       - name: Nommer l'APK
         run: cp build/app/outputs/flutter-apk/app-release.apk AReS.apk
 
-      - uses: actions/upload-artifact@v5
+      - uses: actions/upload-artifact@v6
         with:
           name: AReS-apk
           path: AReS.apk
