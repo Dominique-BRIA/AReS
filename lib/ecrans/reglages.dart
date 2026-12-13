@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../apparence.dart';
@@ -80,7 +81,7 @@ class ReglagesPage extends StatelessWidget {
           const TitreSection('Ta progression'),
           Carte(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('Elle reste sur ce téléphone. Rien n\'est envoyé sur Internet.', style: t.bodyMedium),
+              Text(kIsWeb ? 'Elle reste dans ce navigateur, sur cet appareil. Rien n\'est envoyé sur Internet.' : 'Elle reste sur ce téléphone. Rien n\'est envoyé sur Internet.', style: t.bodyMedium),
               const SizedBox(height: 10),
               OutlinedButton.icon(
                 style: OutlinedButton.styleFrom(foregroundColor: Couleurs.faux),
@@ -123,6 +124,7 @@ class ReglagesPage extends StatelessWidget {
                     "ou réponse établie d'après le cours quand aucun corrigé n'existait. Une réponse discutable est signalée.",
               ),
               const SizedBox(height: 12),
+              if (kIsWeb) Text("L'application Android se télécharge sur github.com/Dominique-BRIA/AReS/releases", style: t.bodySmall),
               Text('Pour corriger une question ou ajouter les épreuves de ton année : github.com/Dominique-BRIA/AReS', style: t.bodySmall),
             ]),
           ),

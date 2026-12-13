@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AReS : réviser le CC et le SN d'administration des réseaux. QCM des épreuves passées, du cours et des exposés, examens blancs avec note négative.">
+  <meta name="theme-color" content="#0B2A5E">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="AReS">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>AReS : révision d'administration des réseaux</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #F5F7FA; }
+    #chargement {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 18px;
+      font-family: Roboto, "Segoe UI", Arial, sans-serif; color: #56627A;
+    }
+    #chargement img { width: 112px; height: 112px; }
+    #chargement .barre { width: 160px; height: 5px; border-radius: 3px; background: #E6EEF9; overflow: hidden; }
+    #chargement .barre div { width: 40%; height: 100%; background: #1A73E8; border-radius: 3px; animation: aller 1.2s ease-in-out infinite; }
+    @keyframes aller { 0% { transform: translateX(-100%); } 100% { transform: translateX(250%); } }
+  </style>
+</head>
+<body>
+  <div id="chargement" role="status" aria-live="polite">
+    <img src="icons/Icon-192.png" alt="">
+    <div class="barre"><div></div></div>
+    <span>Chargement d'AReS…</span>
+  </div>
+  <script>
+    {{flutter_js}}
+    {{flutter_build_config}}
+    _flutter.loader.load({
+      onEntrypointLoaded: async function (moteur) {
+        const appli = await moteur.initializeEngine();
+        document.getElementById('chargement').remove();
+        await appli.runApp();
+      }
+    });
+  </script>
+</body>
+</html>

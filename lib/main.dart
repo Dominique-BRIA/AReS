@@ -33,6 +33,11 @@ class AresApp extends StatelessWidget {
           locale: const Locale('fr'),
           supportedLocales: const [Locale('fr')],
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
+          // Sur un grand écran (version web), l'application garde une largeur de lecture confortable.
+          builder: (context, child) => ColoredBox(
+            color: Couleurs.fond,
+            child: Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: child)),
+          ),
           home: const Coquille(),
         ),
       );

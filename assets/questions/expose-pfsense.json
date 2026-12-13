@@ -211,7 +211,7 @@
    "id": "pfsense-13",
    "theme": "securite",
    "type": "qcm",
-   "enonce": "Une règle « Block 10.0.10.25 →any » placée sous « Pass LAN net →any » :",
+   "enonce": "Une règle « Block 10.0.10.25 → any » placée sous « Pass LAN net → any » :",
    "choix": [
     "bloque bien ce poste",
     "n’a aucun effet sur ce poste",

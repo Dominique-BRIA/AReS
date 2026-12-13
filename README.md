@@ -12,6 +12,10 @@ Elle fonctionne sans Internet et sans compte. Ta progression reste sur ton tél�
 2. Ouvre le fichier sur ton téléphone. Android te demande d'autoriser l'installation depuis cette source : accepte.
 3. Pour mettre à jour, installe la nouvelle version par-dessus l'ancienne : ta progression est conservée.
 
+## Utiliser la version web
+
+La même application fonctionne dans un navigateur, sur ordinateur comme sur téléphone, sans rien installer. Elle est publiée sur Vercel. Ta progression reste alors dans ce navigateur : elle n'est pas partagée avec l'application Android.
+
 ## Ce qu'elle propose
 
 - **Accueil.** Le compte à rebours jusqu'à ton épreuve, ta maîtrise de chaque thème, et le thème à travailler maintenant. Il est choisi selon ce qui tombe le plus et ce que tu maîtrises le moins.
@@ -107,6 +111,15 @@ GitHub Actions s'en charge (`.github/workflows/android.yml`).
 
 - **À chaque envoi sur `main`** : analyse du code, tests, puis construction de l'APK, téléchargeable dans l'onglet **Actions** du dépôt (artefact `AReS-apk`).
 - **Pour publier une version** : crée une étiquette, par exemple `git tag v1.1.0 && git push origin v1.1.0`. L'APK est alors joint à une nouvelle page de **Releases**.
+
+### La version web
+
+À chaque envoi sur `main`, après les tests, GitHub Actions construit le site (artefact `AReS-web`) et le déploie sur Vercel si le secret `VERCEL_TOKEN` existe.
+
+1. Sur vercel.com, ouvre **Account Settings**, puis **Tokens**, et crée un jeton.
+2. Dans le dépôt GitHub, ouvre **Settings**, **Secrets and variables**, puis **Actions**, et ajoute ce jeton sous le nom `VERCEL_TOKEN`.
+
+Au premier déploiement, Vercel crée un projet nommé `ares`. Le lien du site s'affiche dans le résumé de l'exécution, sur l'onglet **Actions**.
 
 ### La clé de signature
 
